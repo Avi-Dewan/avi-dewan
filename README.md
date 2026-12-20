@@ -39,9 +39,6 @@ I work on Java/Spring Boot backend systems, microservices, and production AI too
 | **Infra** | Docker, Cloudflare Pages, AWS S3, NGINX, Zot Registry, Git |
 
 ---
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=avi-dewan&layout=compact&hide_border=true)
-
----
 
 ### Outside Work
 
