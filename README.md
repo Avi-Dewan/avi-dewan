@@ -1,80 +1,52 @@
-# Hi, I'm Avi 👋
+# Avi Dewan
 
-💻 Software Engineer @ Therap BD Ltd  
+Software Engineer at **Therap BD Ltd** (Dhaka, Bangladesh).  
+I work on Java/Spring Boot backend systems, microservices, and production AI tooling (RAG, MCP, guardrails). Outside work, I build and run two live web platforms.
 
-🏗️ Building backend systems with Java & Spring Boot, focused on scalable architecture and real-world product engineering.
-
-🏔️ Montola — an educational initiative focused on making quality education more accessible for students in the Chittagong Hill Tracts.
-
-🌐 Portfolio: https://avi-dewan.github.io/portfolio/
+[Portfolio](https://avi-dewan.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/avi-dewan/) · [Email](mailto:avidewan07@gmail.com)
 
 ---
 
-## 🚀 Current Focus
+### Live Projects
 
-- Montola (building & pre-launch)
-- AWS & cloud-native architectures
-- System design & distributed systems
-- AI-assisted software development
+- **[Montola School](https://www.montolaschool.com)** — Online LMS and digital resource shop for students in the Chittagong Hill Tracts.  
+  `Java 21` `Spring Boot` `Next.js` `TypeScript` `PostgreSQL` `AWS S3` `Flyway` `MCP`  
+  Includes courses, quizzes, payments, S3 PDF delivery, and an embedded Python MCP server with scoped API keys and two-stage human-in-the-loop publishing approval.
 
-
----
-
-## 🚀 Current Status
-
-- ⚙️ Software Engineer @ Therap BD Ltd (production systems)
-- 🏗️ Montola (Beta): — https://www.montolaschool.com
-- 📚 Learning system design & cloud architecture
+- **[JLPTVerse](https://jlptverse.pages.dev)** — JLPT N5, N4, and N3 Japanese learning platform (650+ kanji, 1,990+ vocabulary words, 320 grammar rules, 410 mock exam questions).  
+  `Astro` `Cloudflare Pages` `Turso` `Drizzle ORM` `Tailwind CSS`  
+  Features SM-2 spaced repetition, kanji writing practice, Web Speech TTS, Google OAuth, server-side quiz validation, and a daily analytics admin dashboard.
 
 ---
 
-## ⭐ Highlights
+### What I Work On
 
-- Built microservices-based learning platform (Kafka, Hazelcast, NGINX)
-- Extracted authentication into standalone microservice
-- Dockerized multi-environment production systems
-- Built full-stack EdTech platform (Montola)
-
----
-
-## 🧰 Tech I Work With
-
-**Backend**  
-Java • Spring Boot • Node.js
-
-**Frontend**  
-React • Next.js • Tailwind CSS
-
-**Data**  
-PostgreSQL • Redis • MySQL
-
-**DevOps**  
-Docker • NGINX • GitHub Actions
+- Centralized Knowledge Base platform with automated ingestion pipelines, vector search, API-key auth, and an MCP server layer
+- RAG-powered AI support agent with LLM guardrails, prompt-injection defense, and live-agent escalation
+- Auth microservice extraction, Playwright E2E automation, and multi-environment Docker deployments
 
 ---
 
-## 📊 GitHub Stats
+### Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Java, JavaScript, TypeScript, Python, C/C++, Bash |
+| **Backend** | Spring Boot, Spring MVC, Node.js, Express, Next.js |
+| **AI & Search** | RAG, MCP, Vector Databases, LLM Guardrails |
+| **Frontend** | React, Astro, Svelte, Tailwind CSS |
+| **Data & ORM** | PostgreSQL, Oracle, MySQL, Turso, Drizzle ORM, Flyway, Redis, Hazelcast |
+| **Infra** | Docker, Cloudflare Pages, AWS S3, NGINX, Zot Registry, Git |
+
+---
+
+### GitHub
 
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=avi-dewan&show_icons=true&hide_border=true)
-
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=avi-dewan&layout=compact&hide_border=true)
 
-💡 Focused on backend systems, scalable architecture, and product engineering.
-
 ---
 
-## 🌱 Outside Work
+### Outside Work
 
-🏔️ Trekking  
-📚 Reading  
-🎮 Gaming  
-🍥 Anime  
-
-Highest trek so far: **Khopra Danda, Nepal (4,660m / 15,289 ft)**
-
----
-
-## 📫 Connect
-
-📧 Email: avidewan07@gmail.com  
-🌐 Portfolio: https://avi-dewan.github.io/portfolio/
+Trekking (highest so far: **Khopra Danda, Nepal — 4,660m / 15,289 ft**), reading, gaming, and anime.
